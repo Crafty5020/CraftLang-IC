@@ -1,0 +1,6 @@
+﻿bedrock stack secretNumber = 42;
+
+spawn Main(args[] string) {
+    string message = loot();
+    place($"Your message was: {message} and todays secret number is: {secretNumber}");
+}

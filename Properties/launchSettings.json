@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "CraftLang IC": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\HP\\source\\repos\\CraftLang IC\\main.Mlang\" --method interpret --output Test"
+    }
+  }
+}
